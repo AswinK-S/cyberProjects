@@ -34,7 +34,7 @@ The sniffer detects heavy traffic from specific IPs (possible signs of DoS or po
 | `packet_sniffer.py` | Captures packets and stores them into SQLite database |
 | `packet_analyze.py` | Reads database and visualizes top source IPs |
 | `packet_log.db` | Database file storing captured packet details |
-| `Network_Packet_Sniffer_Project.md` | Project documentation file |
+| `readme.md` | Project documentation file |
 
 ---
 
